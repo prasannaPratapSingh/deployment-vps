@@ -1,11 +1,9 @@
 node_modules/
 dist/
 build/
-.env
 .DS_Store
 *.log
 .idea/
-.vscode/
 coverage/
 *.tsbuildinfo
 *.bak
@@ -17,3 +15,4 @@ coverage/
 *.tgz
 *.log
 *.cache
+config.bat
